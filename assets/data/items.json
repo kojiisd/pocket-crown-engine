@@ -1,0 +1,34 @@
+{
+  "herb": {
+    "name": "やくそう",
+    "target": "ally",
+    "effects": [
+      { "type": "heal", "amount": 40 }
+    ],
+    "description": "HPを40かいふくする"
+  },
+  "mana_drop": {
+    "name": "マナのしずく",
+    "target": "ally",
+    "effects": [
+      { "type": "healMp", "amount": 15 }
+    ],
+    "description": "MPを15かいふくする"
+  },
+  "antidote": {
+    "name": "どくけしそう",
+    "target": "ally",
+    "effects": [
+      { "type": "cureStatus", "statusId": "poison" }
+    ],
+    "description": "どくを ちりょうする"
+  },
+  "cure_all": {
+    "name": "せいすい",
+    "target": "ally",
+    "effects": [
+      { "type": "cureStatus" }
+    ],
+    "description": "わるい じょうたいを すべてなおす"
+  }
+}

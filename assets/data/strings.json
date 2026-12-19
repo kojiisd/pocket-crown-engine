@@ -1,0 +1,232 @@
+{
+  "_comment": [
+    "画面に出る文言。ここに書いたキーだけがエンジンの既定値を上書きする。",
+    "書かなかった項目・このファイル自体が無い場合は既定値が使われる。",
+    "",
+    "{name} のような波かっこはプレースホルダで、実行時に値が入る。",
+    "**使えるプレースホルダ名は文言ごとに決まっている**（lib/config/ui_text.dart 参照）。",
+    "名前を間違えるとその部分が {typo} のまま残り、?debug=1 の赤帯に警告が出る。",
+    "test/resource_template_test.dart が全テンプレートを検査するので、",
+    "文言を書き換えたら flutter test を回すこと。",
+    "",
+    "キーは \"battle.attackLog\" のようなフラット記法でも、",
+    "{\"battle\": {\"attackLog\": ...}} のような入れ子でも書ける。"
+  ],
+
+  "app": {
+    "appTitle": "はじまりの草原",
+    "titleLogoPrefix": "Pocket ",
+    "titleLogoAccent": "Crown",
+    "titleSubtitle": "― A Tale Before the Scattering ―",
+    "titleNewGame": "ニューゲーム",
+    "titleDemoPlay": "デモプレイ",
+    "titleLoad": "ロード",
+    "titleLoading": "ロード中…",
+    "titleNoSaveData": "セーブデータが ありません",
+    "titleSettings": "設定",
+    "settingsSound": "サウンド",
+    "settingsBgm": "BGM",
+    "settingsSe": "こうかおん",
+    "settingsOn": "ON",
+    "settingsOff": "OFF",
+    "settingsClose": "とじる",
+    "gameOverTitle": "GAME OVER",
+    "gameOverPrompt": "タップしてタイトルへ",
+    "loading": "よみこみちゅう"
+  },
+
+  "battle": {
+    "cmdAttack": "⚔ たたかう",
+    "cmdMagic": "✨ まほう",
+    "cmdItem": "🎒 どうぐ",
+    "cmdFlee": "🏃 にげる",
+
+    "enemyAppeared": "{enemy} が あらわれた！",
+    "attackLog": "{attacker} のこうげき！  {damage} ダメージ！",
+    "defeated": "{enemy} を たおした！",
+    "reward": "{exp} EXP と {gold} G をてにいれた！",
+    "playerDown": "{name} は たおれてしまった…",
+    "fleeSuccess": "{name} は うまく にげだした！",
+    "fleeFailed": "しかし まわりこまれてしまった！",
+    "tapToClose": "タップでとじる",
+    "levelUp": "⭐ {name} の レベルが {level} に あがった！",
+
+    "turnOf": "{name} の こうどう",
+    "memberDown": "{name} は たおれた！",
+    "allyOption": "{name}  {hp}/{maxHp}",
+
+    "statusInflicted": "{target} は {status} に なった！",
+    "statusExpired": "{target} の {status} が とけた！",
+    "statusCured": "{target} の {status} が なおった！",
+    "poisonDamage": "{target} は どくで {damage} ダメージ！",
+    "paralyzed": "{target} は しびれて うごけない！",
+    "nothingHappened": "しかし なにも おこらなかった！",
+
+    "back": "◀ もどる",
+    "spellOption": "{name} (MP{mp})",
+    "itemOption": "{name} ×{count}",
+    "targetOptionSingle": "{name}",
+    "targetOptionMulti": "{name} ×{count}",
+    "notEnoughMp": "MPが たりない！",
+    "castSpell": "{caster} は {spell}を となえた！",
+    "healLog": "{target}のHPが {amount} かいふくした！",
+    "healMpLog": "MPが {amount} かいふくした！",
+    "useItem": "{user} は {item}を つかった！",
+
+    "resultLose": "ゲームオーバー（タップでとじる）",
+    "resultFled": "にげきった（タップでとじる）"
+  },
+
+  "field": {
+    "menuButton": "MENU",
+    "healEffect": "✨ HP・MPかいふく！"
+  },
+
+  "howToPlay": {
+    "title": "― あそびかた ―",
+    "entry": "あそびかた",
+    "start": "はじめる",
+    "close": "とじる",
+    "sections": [
+      { "icon": "🕹\uFE0F", "heading": "あるく",
+        "body": "がめんを ドラッグ\n（PC：やじるしキー / WASD）" },
+      { "icon": "💬", "heading": "はなす",
+        "body": "ひとの ほうへ あるいて ぶつかる\nタップで つぎへ すすむ" },
+      { "icon": "💧", "heading": "かいふく",
+        "body": "みずべに むかって あるくと\nHP・MPが かいふくする" },
+      { "icon": "🚪", "heading": "マップいどう",
+        "body": "まちの いりぐちを ふむ" },
+      { "icon": "⚔", "heading": "たたかい",
+        "body": "みちの そとを あるくと てきが でる\nコマンドを タップして たたかう" },
+      { "icon": "☰", "heading": "メニュー",
+        "body": "みぎしたの MENU（PC：Esc）\nセーブは メニューの「システム」から" }
+    ]
+  },
+
+  "npc": {
+    "next": "つぎへ ▶",
+    "close": "とじる",
+    "buy": "かう",
+    "cancel": "やめる",
+
+    "shopTitle": "― どうぐや ―",
+    "priceLabel": "{price} G",
+    "ownedLabel": "しょじ {count}",
+    "equipped": "そうび可",
+    "boughtMsg": "{item} を てにいれた！",
+    "notEnoughGold": "おかねが たりない！",
+    "buyConfirm": "{item} を {price} G で かいますか？",
+    "buyEquipNote": "※いま そうびしている ものと いれかわります",
+
+    "innTitle": "― やどや ―",
+    "innPrompt": "{cost} G で やすんでいきますか？",
+    "innYes": "とまる",
+    "innRested": "HPとMPが すっかり かいふくした！",
+
+    "recruitTitle": "― なかま ―",
+    "recruitPrompt": "{name} を なかまに しますか？",
+    "recruitYes": "なかまに する",
+    "recruitJoined": "{name} が なかまに なった！",
+    "recruitPartyFull": "これいじょう なかまは ふやせない！",
+    "recruitAlready": "{name} は すでに なかまだ。",
+
+    "reviveTitle": "― いのりの ほこら ―",
+    "revivePrompt": "たおれた なかまを いのりの ちからで\nよみがえらせますか？",
+    "reviveYes": "いのる",
+    "reviveDone": "たおれていた なかまが めをさました！",
+    "reviveNobody": "だれも たおれていないようだ。"
+  },
+
+  "menu": {
+    "statusTitle": "― ステータス ―",
+    "settingsTitle": "― 設定 ―",
+
+    "itemContinue": "つづける",
+    "itemParty": "パーティ",
+    "itemMagic": "まほう",
+    "itemItems": "どうぐ",
+    "itemSave": "セーブ",
+    "itemLoad": "ロード",
+    "itemSettings": "設定",
+    "itemTitle": "タイトルへ",
+    "itemSystem": "システム",
+    "itemBack": "もどる",
+    "ok": "OK",
+    "cancel": "キャンセル",
+
+    "iconContinue": "▶",
+    "iconParty": "👥",
+    "iconMagic": "✨",
+    "iconItems": "🎒",
+    "iconSave": "💾",
+    "iconLoad": "📂",
+    "iconSettings": "⚙",
+    "iconTitle": "🏠",
+    "iconSystem": "☰",
+    "iconBack": "◀",
+
+    "systemMenuTitle": "― システム ―",
+    "confirmTitleReturn": "タイトルにもどりますか？\nセーブしていない\nすすみ具合は失われます",
+
+    "partyTitle": "― パーティ ―",
+    "magicTitle": "― まほう ―",
+    "itemsTitle": "― どうぐ ―",
+    "noMagicOwned": "つかえる まほうが ありません",
+    "noItemsOwned": "どうぐを もっていません",
+    "mpCostLabel": "MP {mp}",
+    "itemCountLabel": "×{count}",
+
+    "saved": "セーブしました！",
+    "saveFailed": "セーブに しっぱいしました…",
+    "loaded": "ロードしました！",
+    "noSaveData": "セーブデータが\nありません",
+
+    "defaultPlayerName": "主人公",
+    "levelLabel": "LV {level}",
+    "goldLabel": "💰 {gold} G",
+    "timeLabel": "TIME {time}",
+
+    "statHp": "HP",
+    "statMp": "MP",
+    "statAtk": "ATK",
+    "statDef": "DEF",
+    "statSpd": "SPD",
+    "statExp": "EXP",
+
+    "detailMaxHp": "さいだいHP",
+    "detailMaxMp": "さいだいMP",
+    "detailAttack": "こうげき",
+    "detailDefense": "ぼうぎょ",
+    "detailSpeed": "すばやさ",
+    "detailExp": "けいけん",
+    "detailGold": "おかね",
+    "goldValue": "{gold} G",
+
+    "equipTitle": "― そうび ―",
+    "equipNone": "なし",
+    "iconWeapon": "⚔",
+    "iconArmor": "🛡",
+    "equipBonusAtk": "+{value} こうげき",
+    "equipBonusDef": "+{value} ぼうぎょ",
+    "pickWeaponTitle": "― ぶきを えらぶ ―",
+    "pickArmorTitle": "― ぼうぐを えらぶ ―",
+
+    "fieldUsableMark": "🚩",
+    "pickTargetTitle": "― たいしょうを えらぶ ―",
+    "groupTargetMark": "👥",
+    "allTargetMark": "💥",
+
+    "msgSpeedLabel": "メッセージ速度",
+    "backToSettingsList": "◀ 設定一覧へ",
+    "msgSpeedName": {
+      "1": "瞬間",
+      "2": "超速",
+      "3": "普通",
+      "4": "遅め",
+      "5": "最遅"
+    },
+    "msgSpeedOption": "{level}. {name}",
+    "radioSelected": "● ",
+    "radioUnselected": "○ "
+  }
+}

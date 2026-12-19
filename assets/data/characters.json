@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "name": "シグマ", "sprite": "hero.png", "color": "#4A7FD4", "tileSize": 16,
+    "stats": { "maxHp": 120, "attack": 22, "defense": 8, "speed": 12 },
+    "spellIds": ["fire", "heal", "power_up"],
+    "growth": { "maxHp": 8, "maxMp": 2, "attack": 2, "defense": 1, "speed": 1 }
+  },
+  "ally": {
+    "name": "リナ", "sprite": "ally01.webp", "color": "#D46FA8", "tileSize": 16,
+    "stats": { "maxHp": 100, "attack": 23, "defense": 8, "speed": 17, "maxMp": 16 },
+    "spellIds": ["blizzard", "protect"],
+    "equipWeapon": "bronze_sword", "equipArmor": "leather_armor",
+    "growth": { "maxHp": 7, "maxMp": 2, "attack": 2, "defense": 1, "speed": 2 }
+  },
+  "ally2": {
+    "name": "アレス", "sprite": "ally02.webp", "color": "#4A9F4A", "tileSize": 16,
+    "stats": { "maxHp": 110, "attack": 24, "defense": 12, "speed": 10, "maxMp": 10 },
+    "spellIds": ["power_up"],
+    "equipWeapon": "bronze_sword", "equipArmor": "leather_armor",
+    "growth": { "maxHp": 11, "maxMp": 1, "attack": 3, "defense": 2, "speed": 1 }
+  },
+  "ally3": {
+    "name": "ルナ", "sprite": "ally03.webp", "color": "#E0B23C", "tileSize": 16,
+    "stats": { "maxHp": 85, "attack": 12, "defense": 6, "speed": 13, "maxMp": 45 },
+    "spellIds": ["heal", "protect"],
+    "equipWeapon": "wooden_staff", "equipArmor": "leather_armor",
+    "growth": { "maxHp": 5, "maxMp": 5, "attack": 1, "defense": 1, "speed": 1 }
+  }
+}

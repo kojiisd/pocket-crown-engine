@@ -1,0 +1,53 @@
+{
+  "goblin": {
+    "name": "ゴブリン",
+    "sprite": "goblin.png",
+    "color": "#58C040",
+    "tileSize": 16,
+    "encounterWeight": 5,
+    "expReward": 12,
+    "goldReward": 8,
+    "size": 1,
+    "element": "none",
+    "stats": {
+      "maxHp": 45,
+      "attack": 12,
+      "defense": 4,
+      "speed": 8
+    }
+  },
+  "wolf": {
+    "name": "ウルフ",
+    "sprite": "wolf.png",
+    "color": "#808898",
+    "tileSize": 16,
+    "encounterWeight": 3,
+    "expReward": 15,
+    "goldReward": 6,
+    "size": 1,
+    "element": "none",
+    "stats": {
+      "maxHp": 38,
+      "attack": 16,
+      "defense": 2,
+      "speed": 15
+    }
+  },
+  "golem": {
+    "name": "アイアンゴーレム",
+    "sprite": "golem.png",
+    "color": "#B09060",
+    "tileSize": 16,
+    "encounterWeight": 1,
+    "expReward": 40,
+    "goldReward": 30,
+    "size": 4,
+    "element": "earth",
+    "stats": {
+      "maxHp": 90,
+      "attack": 18,
+      "defense": 14,
+      "speed": 4
+    }
+  }
+}

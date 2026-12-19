@@ -1,0 +1,76 @@
+{
+  "fire": {
+    "name": "ファイア",
+    "mpCost": 5,
+    "usable": "battle",
+    "target": "enemy",
+    "targetScope": "single",
+    "effects": [
+      { "type": "damage", "power": 1.6 }
+    ],
+    "description": "ほのおで敵をこうげきする"
+  },
+  "blizzard": {
+    "name": "ブリザド",
+    "mpCost": 8,
+    "usable": "battle",
+    "target": "enemy",
+    "targetScope": "group",
+    "effects": [
+      { "type": "damage", "power": 1.3 }
+    ],
+    "description": "こおりで おなじしゅるいの敵をまとめてこうげきする"
+  },
+  "meteor": {
+    "name": "メテオ",
+    "mpCost": 14,
+    "usable": "battle",
+    "target": "enemy",
+    "targetScope": "all",
+    "effects": [
+      { "type": "damage", "power": 1.1 }
+    ],
+    "description": "りゅうせいで敵ぜんたいをこうげきする"
+  },
+  "heal": {
+    "name": "ヒール",
+    "mpCost": 4,
+    "usable": "both",
+    "target": "ally",
+    "effects": [
+      { "type": "heal", "amount": 45, "variance": 0.15 }
+    ],
+    "description": "HPをかいふくする"
+  },
+  "poison_touch": {
+    "name": "ポイズン",
+    "mpCost": 6,
+    "usable": "battle",
+    "target": "enemy",
+    "targetScope": "group",
+    "effects": [
+      { "type": "applyStatus", "statusId": "poison" }
+    ],
+    "description": "おなじしゅるいの敵をまとめてどく状態にする"
+  },
+  "protect": {
+    "name": "プロテス",
+    "mpCost": 5,
+    "usable": "battle",
+    "target": "ally",
+    "effects": [
+      { "type": "applyStatus", "statusId": "defense_up" }
+    ],
+    "description": "なかまひとりの ぼうぎょを たかめる"
+  },
+  "power_up": {
+    "name": "バッツ",
+    "mpCost": 5,
+    "usable": "battle",
+    "target": "ally",
+    "effects": [
+      { "type": "applyStatus", "statusId": "attack_up" }
+    ],
+    "description": "なかまひとりの こうげきを たかめる"
+  }
+}

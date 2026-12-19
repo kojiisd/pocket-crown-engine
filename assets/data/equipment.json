@@ -1,0 +1,49 @@
+{
+  "bronze_sword": {
+    "name": "どうのつるぎ",
+    "slot": "weapon",
+    "atkBonus": 5,
+    "attackScope": "single",
+    "description": "こうげき+5"
+  },
+  "iron_sword": {
+    "name": "はがねのつるぎ",
+    "slot": "weapon",
+    "atkBonus": 9,
+    "attackScope": "single",
+    "description": "こうげき+9"
+  },
+  "wooden_staff": {
+    "name": "きのつえ",
+    "slot": "weapon",
+    "atkBonus": 2,
+    "attackScope": "single",
+    "description": "こうげき+2（かるい）"
+  },
+  "battle_axe": {
+    "name": "せんとうのおの",
+    "slot": "weapon",
+    "atkBonus": 7,
+    "attackScope": "group",
+    "description": "こうげき+7／おなじしゅるいの敵をまとめてこうげき"
+  },
+  "war_hammer": {
+    "name": "いくさのつち",
+    "slot": "weapon",
+    "atkBonus": 4,
+    "attackScope": "all",
+    "description": "こうげき+4（ひかえめ）／敵ぜんたいにこうげき"
+  },
+  "leather_armor": {
+    "name": "かわのよろい",
+    "slot": "armor",
+    "defBonus": 3,
+    "description": "ぼうぎょ+3"
+  },
+  "iron_armor": {
+    "name": "はがねのよろい",
+    "slot": "armor",
+    "defBonus": 6,
+    "description": "ぼうぎょ+6"
+  }
+}

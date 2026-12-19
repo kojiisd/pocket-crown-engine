@@ -1,0 +1,51 @@
+{
+  "id": "field_01",
+  "name": "はじまりの草原",
+  "tileSize": 16,
+  "tileTypes": {
+    "0": { "name": "草原", "color": "#5BA85B", "walkable": true,  "encounter": true },
+    "1": { "name": "壁",   "color": "#5A4632", "walkable": false, "encounter": false },
+    "2": { "name": "道",   "color": "#C2A86B", "walkable": true,  "encounter": false },
+    "3": { "name": "水",   "color": "#3F7CAC", "walkable": false, "encounter": false, "heal": true }
+  },
+  "encounterRate": 0.12,
+  "encounterTable": [
+    { "enemyId": "goblin", "weight": 5 },
+    { "enemyId": "wolf",   "weight": 3 },
+    { "enemyId": "golem",  "weight": 1 }
+  ],
+  "spawn": { "x": 5, "y": 6 },
+  "grid": [
+    [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,3,3,3,0,1],
+    [1,0,0,0,0,0,0,0,0,0,3,3,3,0,1],
+    [1,0,0,2,2,2,2,2,0,0,0,0,0,0,1],
+    [1,0,0,2,0,0,0,2,0,0,0,0,0,0,1],
+    [1,0,0,2,0,0,0,2,2,2,2,2,0,0,1],
+    [1,0,0,2,0,0,0,0,0,0,0,2,0,0,1],
+    [1,0,0,2,2,2,2,2,2,2,2,2,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,1,1,1,0,0,0,0,1,1,1,0,0,1],
+    [1,0,1,0,0,0,0,0,0,0,0,1,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]
+  ],
+  "warps": [
+    { "x": 5, "y": 5, "toMapId": "town_01", "toX": 7, "toY": 8, "image": "obj_town.png" }
+  ],
+  "npcs": [
+    {
+      "id": "field_shrine",
+      "name": "いのりの ほこら",
+      "x": 8,
+      "y": 10,
+      "role": "revive",
+      "icon": "⛩",
+      "image": "obj_shrine.png",
+      "dialogue": [
+        "…ここは たびびとを まもる ちいさな ほこら。",
+        "たおれた なかまが いれば、いのりで めをさまさせよう。"
+      ]
+    }
+  ]
+}

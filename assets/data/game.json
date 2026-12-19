@@ -1,0 +1,40 @@
+{
+  "_comment": [
+    "ゲーム全体の構成。どのマップを読み込むか、どこから始まるか、",
+    "どのマップでどのBGMを鳴らすかを決める。",
+    "エンジンはこのファイルを見てゲームを組み立てるので、",
+    "別のRPGを作る時に最初に書き換えるのがここになる。",
+    "",
+    "このファイルが無い／項目が欠けている場合は",
+    "lib/config/asset_paths.dart・game_defaults.dart の既定値が使われる。"
+  ],
+
+  "maps": {
+    "_comment": [
+      "ids: 起動時に読み込む全マップ。assets/data/map_<id>.json が読まれる。",
+      "start: ニューゲーム時の開始マップ（省略時は ids の先頭）。"
+    ],
+    "ids": ["field_01", "town_01"],
+    "start": "field_01"
+  },
+
+  "bgm": {
+    "_comment": [
+      "マップIDごとのフィールドBGM。ここに無いマップは default にフォールバックする。",
+      "パスは assets/ を含めない（audioplayers の仕様）。"
+    ],
+    "default": "audio/bgm/bgm_field.mp3",
+    "byMapId": {
+      "field_01": "audio/bgm/bgm_field.mp3",
+      "town_01": "audio/bgm/bgm_town.mp3"
+    }
+  },
+
+  "storage": {
+    "_comment": [
+      "webKeyPrefix: Web版でセーブ・設定を保存する localStorage のキーの接頭辞。",
+      "同じドメインに置いた他のゲームとセーブが混ざらないよう、ゲームごとに変える。"
+    ],
+    "webKeyPrefix": "pocket-crown/"
+  }
+}

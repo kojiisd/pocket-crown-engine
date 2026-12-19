@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A data-driven 2D RPG engine built with Flutter + Flame.">
+
+  <!--
+    モバイルブラウザでのタッチ操作対策。
+    これが無いと、フィールドのスワイプ操作がブラウザ側のスクロール・
+    ピンチズーム・引っ張って更新・履歴ナビゲーション（左右スワイプで
+    ページ遷移）として処理されてしまい、ゲームの入力にならない。
+      - viewport      : 端末幅に合わせ、ピンチズームを禁止する
+      - touch-action  : タッチをブラウザのジェスチャーに使わせない
+      - overscroll-behavior : 引っ張って更新・スワイプでの戻る/進むを止める
+  -->
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+      touch-action: none;
+      overscroll-behavior: none;
+      -webkit-overflow-scrolling: auto;
+      /* 長押しでの選択・コンテキストメニューもゲーム操作の邪魔になる */
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /*
+      touch-action は「継承されない」プロパティなので、html/bodyに書いても
+      Flutterがその内側に生成する要素には効かない。実際にタッチを受け取るのは
+      これらの要素なので、個別に指定し直す必要がある。
+      （要素名はFlutterのバージョンで変わりうるため、将来動かなくなったら
+        ブラウザの開発者ツールでDOM構造を確認すること）
+    */
+    flutter-view,
+    flt-glass-pane,
+    flt-scene-host,
+    flt-semantics-host,
+    body > canvas,
+    body > flutter-view canvas {
+      touch-action: none !important;
+      overscroll-behavior: none;
+    }
+  </style>
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Pocket Crown">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Pocket Crown</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

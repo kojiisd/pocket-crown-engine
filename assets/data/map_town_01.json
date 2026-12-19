@@ -1,0 +1,346 @@
+{
+  "id": "town_01",
+  "name": "はじまりの村",
+  "tileSize": 16,
+  "encounterRate": 0.0,
+  "spawn": {
+    "x": 7,
+    "y": 8
+  },
+  "tileTypes": {
+    "0": {
+      "name": "草原",
+      "color": "#4AAA28",
+      "walkable": true,
+      "encounter": false
+    },
+    "1": {
+      "name": "壁",
+      "color": "#7A6A55",
+      "walkable": false,
+      "encounter": false
+    },
+    "2": {
+      "name": "砂道",
+      "color": "#D9C08A",
+      "walkable": true,
+      "encounter": false
+    },
+    "3": {
+      "name": "水",
+      "color": "#4A90D9",
+      "walkable": false,
+      "encounter": false,
+      "heal": true
+    }
+  },
+  "grid": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "warps": [
+    {
+      "x": 7,
+      "y": 10,
+      "toMapId": "field_01",
+      "toX": 5,
+      "toY": 5
+    }
+  ],
+  "npcs": [
+    {
+      "id": "shopkeeper",
+      "name": "どうぐや",
+      "x": 4,
+      "y": 3,
+      "role": "shop",
+      "icon": "🧙",
+      "image": "npc_shop.png",
+      "dialogue": [
+        "いらっしゃい！",
+        "たびに ひつようなものは そろってるよ。"
+      ],
+      "shopItemIds": [
+        "herb",
+        "mana_drop",
+        "antidote",
+        "cure_all",
+        "bronze_sword",
+        "iron_sword",
+        "battle_axe",
+        "war_hammer",
+        "leather_armor",
+        "iron_armor"
+      ]
+    },
+    {
+      "id": "innkeeper",
+      "name": "やどやのおやじ",
+      "x": 9,
+      "y": 3,
+      "role": "inn",
+      "icon": "🛏",
+      "image": "npc_inn.png",
+      "innCost": 10,
+      "dialogue": [
+        "ゆっくり やすんでいきなされ。"
+      ]
+    },
+    {
+      "id": "villager_1",
+      "name": "むらびと",
+      "x": 2,
+      "y": 8,
+      "role": "talk",
+      "icon": "👨‍🌾",
+      "image": "npc_farmer.png",
+      "dialogue": [
+        "きたの そうげんには まものが でる。",
+        "みずべで やすむと げんきに なるらしいぞ。"
+      ]
+    },
+    {
+      "id": "villager_2",
+      "name": "ものしりじいさん",
+      "x": 11,
+      "y": 8,
+      "role": "talk",
+      "icon": "👴",
+      "image": "npc_elder.png",
+      "dialogue": [
+        "そうげんの ほこらで いのれば",
+        "たおれた なかまも めを さますそうじゃ。"
+      ]
+    },
+    {
+      "id": "ally_rina",
+      "name": "リナ",
+      "x": 4,
+      "y": 8,
+      "role": "recruit",
+      "icon": "🧝‍♀️",
+      "recruitCharId": "ally",
+      "dialogue": [
+        "わたしも たびに でたいの。",
+        "まほうなら すこし つかえるわ。",
+        "いっしょに つれて いってくれない？"
+      ]
+    },
+    {
+      "id": "ally_2",
+      "name": "アレス",
+      "x": 6,
+      "y": 1,
+      "role": "recruit",
+      "icon": "🛡",
+      "recruitCharId": "ally2",
+      "dialogue": [
+        "おれは ちからには じしんがある。",
+        "パーティに くわえてくれよ。"
+      ]
+    },
+    {
+      "id": "ally_3",
+      "name": "ルナ",
+      "x": 8,
+      "y": 1,
+      "role": "recruit",
+      "icon": "🌿",
+      "recruitCharId": "ally3",
+      "dialogue": [
+        "かいふくの まほうなら まかせて。",
+        "みんなの ささえに なりたいの。"
+      ]
+    }
+  ]
+}

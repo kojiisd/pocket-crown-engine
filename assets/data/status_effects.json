@@ -1,0 +1,47 @@
+{
+  "poison": {
+    "name": "どく",
+    "kind": "poison",
+    "duration": 5,
+    "durationVariance": 1,
+    "potency": 6,
+    "icon": "☠",
+    "description": "まいターン ダメージをうける"
+  },
+  "paralysis": {
+    "name": "まひ",
+    "kind": "paralysis",
+    "duration": 3,
+    "durationVariance": 1,
+    "potency": 35,
+    "icon": "⚡",
+    "description": "ときどき うごけなくなる"
+  },
+  "attack_up": {
+    "name": "こうげきアップ",
+    "kind": "attackUp",
+    "duration": 6,
+    "durationVariance": 1,
+    "multiplier": 1.5,
+    "icon": "🔺",
+    "description": "こうげきりょくが 1.5ばい"
+  },
+  "defense_up": {
+    "name": "ぼうぎょアップ",
+    "kind": "defenseUp",
+    "duration": 6,
+    "durationVariance": 1,
+    "multiplier": 1.6,
+    "icon": "🛡",
+    "description": "ぼうぎょりょくが 1.6ばい"
+  },
+  "attack_down": {
+    "name": "こうげきダウン",
+    "kind": "attackDown",
+    "duration": 6,
+    "durationVariance": 1,
+    "multiplier": 0.6,
+    "icon": "🔻",
+    "description": "こうげきりょくが 0.6ばい"
+  }
+}

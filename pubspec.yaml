@@ -1,0 +1,33 @@
+name: pocket_crown
+description: "Pocket Crown - データ駆動の2D RPGエンジン (Flutter + Flame)"
+publish_to: 'none'
+version: 0.2.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ">=1.16.0 <1.20.0"
+  path_provider: ^2.1.4
+  # path_provider_android 2.3.0 以降は jni パッケージに依存する。jni は CMake/NDK での
+  # ネイティブビルドを要求する唯一の依存であり、ARM64 Linux ホスト（Termux/proot 等）では
+  # Google が ARM64 版 NDK clang を配布していないためビルドできない。
+  # ここを 2.2 系に固定することで NDK/CMake 自体が不要になる。
+  # 解除する場合は、対象ホストで NDK ツールチェインが動くことを確認してから行うこと。
+  path_provider_android: ">=2.2.5 <2.3.0"
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/images/
+    - assets/audio/bgm/
+    - assets/audio/se/

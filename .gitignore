@@ -1,0 +1,43 @@
+# ── Dart / Flutter のビルド生成物 ──
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# ※pubspec.lock は **コミットする**。
+# アプリ（publish_to: none）では依存バージョンを固定するのがDart公式の推奨で、
+# CIと手元で同じ依存が解決されることを保証するため。
+# （ライブラリとして公開するパッケージでは逆に除外するのが通例。）
+
+# ── IDE ──
+.idea/
+*.iml
+.vscode/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── ログ・一時ファイル ──
+*.log
+
+# ── ローカル環境固有の設定（コミットすると他人のビルドを壊す）──
+# android/local.properties は android/.gitignore 側で除外済み。
+# aapt2 等のホスト固有の回避策は ~/.gradle/gradle.properties に置くこと。
+# 詳細は README「ARM64 Linux ホストでビルドする場合」を参照。
+
+# ── Claude Code のローカル設定（個人の権限設定が入る）──
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# ── 署名鍵（絶対にコミットしないこと）──
+*.jks
+*.keystore
+key.properties
+
+# ── 個人用の Claude Code 向けメモ（CLAUDE.md の個人版。自動で読み込まれる）──
+CLAUDE.local.md
+
+# ── Claude Code のサブエージェント定義（開発者個人の作業環境向け）──
+.claude/agents/

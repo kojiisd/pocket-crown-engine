@@ -1,0 +1,60 @@
+{
+  "_comment": [
+    "UIの配色。ここに書いたキーだけがエンジンの既定値を上書きする。",
+    "書かなかった項目・このファイル自体が無い場合は既定値が使われるので、",
+    "変えたい色だけを書けばよい。",
+    "値は \"#RRGGBB\" または \"#AARRGGBB\"（先頭2桁が不透明度）。",
+    "キー名は lib/config/app_colors.dart の getter 名と一致させること。",
+    "※ parseFallback / debugBanner* は意図的に差し替え不可にしてある",
+    "  （リソースの設定ミスを知らせる経路自体が壊れるのを防ぐため）。"
+  ],
+
+  "textPrimary": "#CCE0FF",
+  "textDim": "#7A9AD8",
+  "textAccent": "#FFDD44",
+  "textDanger": "#FF7777",
+
+  "panelTop": "#0E2258",
+  "panelBottom": "#05102A",
+  "panelTitleMid": "#162D6A",
+  "border": "#5A8FFF",
+  "borderFaint": "#1F5A8FFF",
+  "borderUnselected": "#335A8FFF",
+  "borderTranslucent": "#995A8FFF",
+  "battleUiBackground": "#030C1E",
+
+  "buttonTop": "#1A3A7A",
+  "buttonBottom": "#0A2050",
+  "buttonDisabledTop": "#0A1828",
+  "buttonDisabledBottom": "#061018",
+
+  "barBackground": "#05101E",
+  "barHpAlly": "#38D838",
+  "barMpAlly": "#3888E0",
+  "barMpPlayer": "#4A90E2",
+
+  "damageToEnemy": "#FFEE44",
+  "damageToPlayer": "#FF6060",
+
+  "skyGradient": ["#3E7FD8", "#8FD3FB", "#D8ECFB"],
+  "groundDepthShade": "#4D000000",
+  "groundFallback": "#3A8A3A",
+
+  "titleBgCenter": "#0E1B3A",
+  "titleBgEdge": "#04060F",
+  "titleLogoAccent": "#6AB4F5",
+  "titleGlowNear": "#E65AB4FF",
+  "titleGlowFar": "#805A8FFF",
+  "titleAccentGlowNear": "#64B4FF",
+  "titleAccentGlowFar": "#CC5A8FFF",
+  "titleSubtitle": "#B2B4D2FF",
+
+  "fieldBackground": "#0A1008",
+  "healGlow": "#AFE0FF",
+  "healText": "#7FE0FF",
+
+  "spriteFallback": "#4F86F7",
+
+  "gameOverText": "#FF3B3B",
+  "gameOverGlow": "#B3FF0000"
+}
